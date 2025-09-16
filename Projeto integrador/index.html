@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elemento 3D com Spline</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #111;
+    }
+    spline-viewer {
+      width: 1000px;
+      height: 1000px;
+    }
+
+    elemento3d{
+        width: 500px;
+        height: 500px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Importa o viewer do Spline -->
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.57/build/spline-viewer.js"></script>
+
+  <!-- Aqui vai a sua cena 3D -->
+  <spline-viewer url="https://prod.spline.design/jDFhCPLEj2UHcv2Y/scene.splinecode"></spline-viewer>
+
+
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.57/build/spline-viewer.js"></script>
+<spline-viewer url="undefined" class="elemento3d"></spline-viewer>
+</body>
+</html>
